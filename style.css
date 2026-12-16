@@ -1,0 +1,169 @@
+body 
+{
+    padding-top: 30px;
+    font-family: Arial;
+    background: linear-gradient(135deg, turquoise, rgb(105, 173, 59));
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 98dvh;
+    width: 80%;
+    margin: auto;
+    text-align: center;
+}
+
+h2 
+{
+    color: white; 
+}
+
+#btn
+{
+    background-color: transparent;
+    border: none; 
+    cursor: pointer; 
+    transform: scale(1);
+}
+
+#btn:hover 
+{
+    transform: scale(1.05);
+}
+
+.whoBakery
+{
+    border: white 5px solid; 
+    color: white; 
+
+    width: 30%;
+    height: 8dvh;
+    border-radius: 10px;
+    margin-bottom: 40px;
+
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-self: center;
+    justify-content: center;
+
+    background-color: rgb(8, 204, 8);
+    cursor: pointer;
+}
+
+.CookieNumContainer
+{
+    border: white 3px solid; 
+    color: white; 
+
+    width: 15%;
+    height: 5.2dvh;
+    border-radius: 10px;
+    margin-bottom: 40px;
+
+    justify-self: center;
+    text-align: center;
+    background-color: rgba(44, 134, 195, 0.7);
+    cursor: pointer;
+    backdrop-filter: blur(1px); 
+}
+
+#newTry
+{
+    margin-bottom: 30px;
+    width: 8%;
+    height: 3dvh;
+    border-radius: 10px;
+    border: #fff 3px solid; 
+    background-color: rgb(71, 116, 71);
+    font-size: 14px;
+    color: white; 
+}
+
+.buy
+{
+    background-color: white;
+    border: none;
+    border-radius: 10px;
+    width: 25%;
+    height: 3.2dvh;
+    justify-self: center;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+}
+
+.buy p 
+{
+    padding-left: 10px;
+}
+
+.buybtn
+{
+    height: 101%;
+    border-radius: 0px 8px 8px 0px;
+    border: none;
+    background-color: red;
+    color: white; 
+    cursor: pointer;
+}
+
+@media only screen and (min-width: 150px) and (max-width:500px)
+{
+    body 
+    {
+        width: 95%;
+    }
+    .whoBakery
+    {
+        width: 90%;
+    }
+
+    .CookieNumContainer
+    {
+        width: 50%;
+        height: 8dvh;
+    }
+
+    .buy
+    {
+        width: 90%;
+        font-size: 12px;
+    }
+
+    #newTry
+    {
+        width: 30%;
+        height: 4dvh;
+    }
+}
+
+@media only screen and (min-width:501px) and (max-width: 1100px)
+{
+    .body 
+    {
+        height: 10dvh;
+    }
+
+    .whoBakery
+    {
+        width: 80%;
+    }
+
+    .CookieNumContainer
+    {
+        width: 50%;
+        height: 5dvh;
+    }
+
+    .buy
+    {
+        width: 70%;
+    }
+
+    #newTry
+    {
+        width: 20%;
+    }
+}
