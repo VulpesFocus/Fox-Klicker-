@@ -26,5 +26,5 @@ Ein kleiner Cookie Klicker mit einen Fuchs Touch. Klicke auf den Fuchs, sammle F
 Einfach das Repo klonen und die `index.html` im Browser öffnen – kein Build-Prozess nötig:
 
 ```bash
-git clone https://github.com/VulpesFocus/DEIN-REPO-NAME.git
+git clone https://github.com/VulpesFocus/Fox-Klicker-.git
 # index.html im Browser öffnen
